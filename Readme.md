@@ -61,3 +61,6 @@ Bu proje Web Tasarımı dersi kapsamında eğitim amacıyla hazırlanmıştır.
 
 **Proje Adı:** Sihirli Fincan
 
+## 🖥️ Masaüstü Görünümü
+
+![Sihirli Fincan Masaüstü Tasarımı](images/screenshots/masaustu.png)
