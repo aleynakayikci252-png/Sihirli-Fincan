@@ -48,6 +48,7 @@ menuItems.forEach(function (item) {
 });
 
 
+
 // İLETİŞİM FORMU KONTROLÜ
 
 const contactForm = document.getElementById("contactForm");
@@ -60,6 +61,10 @@ contactForm.addEventListener("submit", function (event) {
     const subject = document.getElementById("subject").value.trim();
     const message = document.getElementById("message").value.trim();
 
+    // E-posta formatı kontrolü
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    // Boş alan kontrolü
     if (!name || !email || !subject || !message) {
 
         event.preventDefault();
@@ -67,11 +72,25 @@ contactForm.addEventListener("submit", function (event) {
         formMessage.textContent = "Lütfen bütün alanları doldurun.";
         formMessage.style.color = "red";
 
-    } else {
+    }
+
+    // E-posta kontrolü
+    else if (!emailPattern.test(email)) {
+
+        event.preventDefault();
+
+        formMessage.textContent = "Lütfen geçerli bir e-posta adresi girin.";
+        formMessage.style.color = "red";
+
+    }
+
+    else {
 
         formMessage.textContent = "Formunuz gönderiliyor...";
         formMessage.style.color = "green";
 
     }
+
+});
 
 });
