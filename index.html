@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sihirli Fincan, kahve ve tatlıların buluştuğu sıcak ve huzurlu bir kafe.">
+
+    <title>Sihirli Fincan | Her Lokmada Biraz Sihir</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Dosyası -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ÜST MENÜ -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#anasayfa" class="logo">
+                <img src="images/logo.png" alt="Sihirli Fincan logosu">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#anasayfa">Ana Sayfa</a></li>
+                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#menumuz">Menümüz</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+            </ul>
+
+            <button id="themeButton" type="button">Karanlık Mod</button>
+
+            <button class="menu-button" id="menuButton" type="button"
+                aria-label="Menüyü aç veya kapat">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- ANA İÇERİK -->
+    <main>
+
+        <!-- KARŞILAMA ALANI -->
+        <section class="hero" id="anasayfa">
+
+            <div class="hero-content">
+
+                <h1>Küçük mutlulukların büyülü adresi...</h1>
+
+                <p>Her lokmada biraz sihir, her yudumda mutluluk</p>
+
+                <p>
+                    Sevgiyle hazırlanan kahveler, pastalar ve tatlılarla
+                    büyülü anlar seni bekliyor.
+                </p>
+
+                <a href="#menumuz" class="hero-button">Menümüzü Keşfet</a>
+
+            </div>
+
+            <figure class="hero-image">
+                <img src="images/hero.jpg" alt="Sihirli Fincan kafesinde kahve ve tatlı sunumu">
+            </figure>
+
+        </section>
+
+
+        <!-- MENÜMÜZ -->
+        <section class="menu-section" id="menumuz">
+
+            <h2>Lezzet Dolu Menümüz</h2>
+
+            <div class="menu-grid">
+
+                <article class="menu-card">
+                    <img src="images/kahve.jpg" alt="Özenle hazırlanmış kahve çeşitleri">
+
+                    <h3>Kahveler</h3>
+
+                    <p>
+                        Özenle hazırlanan kahvelerimizle,
+                        kendine küçük bir mutluluk molası ver.
+                    </p>
+                </article>
+
+
+                <article class="menu-card">
+                   <img class="pasta-fotografi" src="images/pasta.jpg" alt="Lezzetli ve taze pasta">
+
+                    <h3>Pastalar</h3>
+
+                    <p>
+                        Sevgiyle hazırlanan pastalarımızla,
+                        tatlı anların lezzetini keşfet.
+                    </p>
+                </article>
+
+
+                <article class="menu-card">
+                    <img src="images/tatli.jpg" alt="Birbirinden lezzetli tatlı çeşitleri">
+
+                    <h3>Tatlılar</h3>
+
+                    <p>
+                        Her lokmasında mutluluk saklı,
+                        birbirinden özel tatlılarımızı keşfet.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HAKKIMIZDA -->
+        <section class="about-section" id="hakkimizda">
+
+            <h2>Biz Kimiz?</h2>
+
+            <p>
+                Bizim için kahve ve tatlı, yalnızca birer lezzet değil;
+                sevdiklerimizle paylaştığımız güzel anların bir parçası.
+
+                Sevgiyle hazırladığımız kahvelerimiz ve pastalarımızla
+                her misafirimize özel hissettiren sıcak bir ortam sunuyoruz.
+
+                Sihirli Fincan'da her lokmada biraz sihir,
+                her yudumda mutluluk var!
+            </p>
+
+        </section>
+
+
+       
+
+            </div>
+
+        </section>
+
+
+        <!-- İLETİŞİM -->
+         <h2 class="contact-title">Bizimle İletişime Geç</h2>
+        <section class="contact-section" id="iletisim">
+           
+            <div class="contact-info">
+
+                <h2>Bize Ulaşın</h2>
+
+                <p>Sihirli Fincan'a hoş geldiniz.</p>
+
+                <address>
+                    <p>📍 Adres: İzmir, Türkiye</p>
+                    <p>☎ Telefon: 0555 000 00 00</p>
+                    <p>✉ E-posta: info@sihirlicincan.com</p>
+                    <p>◷ Çalışma Saatleri: 09.00 - 22.00</p>
+                </address>
+
+            </div>
+
+
+                  <div class="contact-form-area">
+    <h3 class="contact-form-title">Bize Mesaj Gönderin</h3>
+            <div class="contact-form">
+              
+            
+
+                <form action="iletisim.php" method="POST" id="contactForm">
+
+                 
+                  <input type="text" id="name" name="name" placeholder="Adınız Soyadınız" required>
+
+                   
+                    <input type="email" id="email" name="email" placeholder="E-posta Adresiniz" required>
+
+                  
+                  <input type="text" id="subject" name="subject" placeholder="Konu" required>
+
+                  
+                    <textarea id="message" name="message" rows="4" placeholder="Mesajınızı buraya yazınız..." required></textarea>
+                    <button type="submit">Gönder</button>
+
+                </form>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </div>
+</div>
+        </section>
+
+    </main>
+
+
+    <!-- ALT BİLGİ -->
+    <footer class="footer">
+
+        <h3>SİHİRLİ FİNCAN</h3>
+
+        <p>Her lokmada biraz sihir, her yudumda mutluluk.</p>
+
+        <p>© 2026 Sihirli Fincan. Tüm hakları saklıdır.</p>
+
+    </footer>
+
+
+    <!-- JavaScript Dosyası -->
+    <script src="script.js"></script>
+
+</body>
+</html>
