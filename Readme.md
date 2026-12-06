@@ -15,6 +15,19 @@ Projenin amacı; kullanıcı dostu, estetik ve mobil uyumlu bir web sitesi tasar
 - Masaüstü ve mobil ekranlara uygun tasarım
 - Figma ile hazırlanan UI/UX taslağı
 
+### 🎨 Renk Paleti
+
+- Ana renk: Kahverengi – `#80594D`
+- İkincil renk: Açık krem – `#D49B98`
+- Yardımcı renk: Beyaz – `#FFFFFF`
+- Metin rengi: Koyu gri – `#A9A18D`
+
+### ✍️ Yazı Tipleri
+
+- Poppins (Google Fonts)
+- Playfair Display (Google Fonts)
+
+
 ## ✨ Web Sitesi Özellikleri
 
 - Ana sayfa ve karşılama alanı
