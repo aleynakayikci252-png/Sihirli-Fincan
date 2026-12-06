@@ -51,9 +51,15 @@ Web sitesi masaüstü ve mobil cihazlara uyumlu olacak şekilde geliştirilmişt
 
 ## 🚀 Canlı Web Sitesi
 
-[ Sihirli Fincan Web Sitesini Görüntüle](https://aleynakayikci252-png.github.io/Sihirli-Fincan/)
+**PHP Destekli Tam Sürüm:**
 
-**Not:** GitHub Pages PHP kodlarını çalıştırmadığı için iletişim formunun PHP işlemleri XAMPP yerel sunucusu üzerinden test edilmiştir.
+[Sihirli Fincan Web Sitesini Görüntüle](https://sihirli-fincan.infinityfreeapp.com/)
+
+**GitHub Pages Ön Yüzü:**
+
+[Sihirli Fincan Web Sitesini Görüntüle](https://aleynakayikci252-png.github.io/Sihirli-Fincan/)
+
+PHP destekli sürümde iletişim formu sunucu tarafında işlenmekte ve gönderilen bilgiler metin dosyasına kaydedilmektedir.
 
 ## 👩‍💻 Geliştirici
 
@@ -64,3 +70,7 @@ Bu proje Web Tasarımı dersi kapsamında eğitim amacıyla hazırlanmıştır.
 ## 🖥️ Masaüstü Görünümü
 
 ![Sihirli Fincan Masaüstü Tasarımı](images/screenshots/masaustu.png)
+
+## 📱 Mobil Görünümü
+
+![Sihirli Fincan Mobil Tasarımı](images/screenshots/mobil.png)

@@ -529,3 +529,10 @@ body.dark-mode .contact-form textarea {
     object-fit: cover;
     object-position: center 15%;
 }
+/* KARANLIK MOD BAŞLIK DÜZENLEMELERİ */
+
+body.dark-mode .contact-title,
+body.dark-mode .contact-form-title,
+body.dark-mode .contact-info h2 {
+    color: #F5DED3;
+}
